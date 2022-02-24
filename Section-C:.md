@@ -1,0 +1,1 @@
+ UML/Design: contains the following C.1) UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project.
