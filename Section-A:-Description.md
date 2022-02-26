@@ -8,8 +8,8 @@ Also, I didn't do unit testing.
 
 A.2)List of Classes: with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries. 
 
-1.AdressBookApplication
-  -main() - prompts user, provides interface to access menu functions
+1. AdressBookApplication
+   -1main() - prompts user, provides interface to access menu functions
 2.menu
   -LoadFromFile - prompts user for filename, then calls AddressBooks init(filename)
   -Addition- reads variable needed to call constructor for Address Entry, then does so, and calls add(userEntry) to add that constructed AddressEntry. As I am using a treemap, I have made the Key all variables concatenated together, to allow for as many duplicates as possible, but not exact duplicates. 
